@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><library>
+    <book ISBN="1">
+      <title>Book Title</title>
+      <author>Author One</author>
+      <year>2022</year>
+      <genre>fiction</genre> 
+    </book>
+<book ISBN="1"><title>1</title><author>1</author><year>1</year><genre>Romance</genre></book></library>
